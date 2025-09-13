@@ -1,0 +1,240 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  background: #111;
+}
+
+/* Hero background */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("https://expro.vn/thumbnail/post_1704620386_thiet-ke-web-bong-da-online-chuyen-nghiep.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+}
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  color: #ffcc00;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #ffcc00, 0 0 20px #ffaa00, 0 0 40px #ffaa00;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ffcc00, 0 0 20px #ffaa00; }
+  to { text-shadow: 0 0 20px #ffdd55, 0 0 40px #ffcc00, 0 0 60px #ffaa00; }
+}
+
+.nav a {
+  margin-left: 30px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #ffcc00;
+}
+
+/* Hero content */
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.content h1 {
+  font-size: 60px;
+  font-weight: 900;
+  color: #ffcc00;
+  text-shadow: 0 0 15px #ffaa00, 0 0 30px #ffcc00;
+  margin-bottom: 20px;
+  animation: fadeInDown 1.5s ease;
+}
+
+.content h1 span {
+  font-size: 24px;
+  font-weight: 400;
+  color: #fff;
+}
+
+.content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  animation: fadeInUp 2s ease;
+}
+
+.buttons .btn {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 30px;
+  background: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons .btn:hover {
+  background: #ffaa00;
+  transform: scale(1.05);
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #222;
+  padding: 30px;
+  border-radius: 12px;
+  width: 400px;
+  text-align: center;
+  animation: scaleIn 0.4s ease;
+  position: relative;
+  box-shadow: 0 0 15px rgba(255,215,0,0.3);
+}
+
+.modal-content h2 {
+  color: #ffcc00;
+  margin-bottom: 20px;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Captcha */
+.captcha-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #333;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+.captcha-box span {
+  color: #ffcc00;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Nút submit */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #FFD700, #FFA500);
+  color: #111;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-submit:hover {
+  background: linear-gradient(90deg, #FFA500, #FFD700);
+  transform: scale(1.05);
+}
+
+/* Switch link */
+.auth-switch {
+  margin-top: 15px;
+}
+.auth-switch a {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: bold;
+}
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 28px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}

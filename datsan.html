@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two H Sport</title>
+  <link rel="stylesheet" href="datsan.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Two H Sport</div>
+    <nav class="nav">
+      <a href="#">Trang chủ</a>
+      <a href="#">Đặt sân</a>
+      <a href="#">Liên hệ</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Two H Sport <br><span>Sân bóng là nơi hội tụ của các chiến binh !</span></h1>
+      <p>Nơi những pha bóng rực lửa, tinh thần đồng đội và khát khao chiến thắng hòa làm một.</p>
+      <div class="buttons">
+        <button class="btn" onclick="openModal('loginForm')">Đăng nhập</button>
+        <button class="btn" onclick="openModal('registerForm')">Đăng ký</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="authModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+
+      <!-- Form Login -->
+      <form id="loginForm" class="form">
+        <h2>Đăng nhập</h2>
+        <input type="text" placeholder="Tên đăng nhập" required>
+        <input type="password" placeholder="Mật khẩu" required>
+
+        <!-- Captcha -->
+        <div class="captcha-box">
+          <span id="loginCaptcha"></span>
+          <input type="text" id="loginCaptchaInput" placeholder="Nhập mã xác nhận" required>
+        </div>
+
+        <button type="submit" class="btn-submit">Đăng nhập</button>
+        <p class="auth-switch">Chưa có tài khoản? 
+          <a href="#" onclick="switchForm('registerForm')">Đăng ký ngay</a>
+        </p>
+      </form>
+
+      <!-- Form Register -->
+      <form id="registerForm" class="form hidden">
+        <h2>Đăng ký</h2>
+        <input type="text" placeholder="Tên đăng nhập" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Mật khẩu" required>
+
+        <!-- Captcha -->
+        <div class="captcha-box">
+          <span id="registerCaptcha"></span>
+          <input type="text" id="registerCaptchaInput" placeholder="Nhập mã xác nhận" required>
+        </div>
+
+        <button type="submit" class="btn-submit">Đăng ký</button>
+        <p class="auth-switch">Đã có tài khoản? 
+          <a href="#" onclick="switchForm('loginForm')">Đăng nhập ngay</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="datsan.js"></script>
+</body>
+</html>
